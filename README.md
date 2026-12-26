@@ -19,4 +19,4 @@ A lightweight to-do list web app built with HTML, CSS, and vanilla JavaScript.
 2. Open `index.html` in any modern browser.
 
 ## Live Demo
-[View Live App](https://<your-username>.github.io/task-manager/)
+[View Live App](https://gauravsworkspace08-arch.github.io/task-manager-To-Do-list/)
